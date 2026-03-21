@@ -611,3 +611,27 @@ body:not(.user-is-tabbing) a:focus {
         padding: var(--gutter-medium) 0;
     } 
 }
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.btn {
+  border-radius: 8px;
+  padding: 10px 20px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.work__box {
+  border: 1px solid #eee;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.work__box:hover {
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
